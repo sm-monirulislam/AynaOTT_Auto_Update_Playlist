@@ -4,7 +4,7 @@
     "devoloper": "Monirul Islam",
     "telegram group": "https://t.me/sm_iptv_bd",
     "channels_amount": 235,
-    "last_update": "2026-12-15",
+    "last_update": "2026-12-16",
     "response": [
         {
             "id": "019de785-3984-7c6c-b734-30d6bb22b3b8",
@@ -207,7 +207,7 @@
             "name": "Iqra Bangla",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_1e415d048ff6a503320fe9e8cb703345_playmist_iqra_bangla_tv_400x400.jpg",
             "group": "Bangla",
-            "url": "https://tvsen3.aynaott.com/EuEy5mBW/index.m3u8"
+            "url": "https://tvsen5.aynaott.com/iqrabangla/index.m3u8"
         },
         {
             "id": "019de785-3945-77dc-81be-262720b600b9",
@@ -347,7 +347,7 @@
             "name": "   \t USA TV",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_5a24c9ea31ddb4a1dd46cc0f11b79c8e_playmist_usa_tv_400x400.jpg",
             "group": "News",
-            "url": "https://tvsen3.aynaott.com/dbbcY6NG/index.m3u8"
+            "url": "https://tvsen7.aynaott.com/USA/index.m3u8"
         },
         {
             "id": "019de785-3b8e-7371-9211-d19b9ddac773",
@@ -403,7 +403,7 @@
             "name": "BBC News",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_bea6d56aa19a59e2bc272736880a97f3_playmist_bbc_news_400x400.jpg",
             "group": "News",
-            "url": "https://tvsen1.aynaott.com/shn6jGTk/index.m3u8"
+            "url": "https://tvsen7.aynaott.com/BBCNews/index.m3u8"
         },
         {
             "id": "019de785-3a41-744d-9181-46d6365a8432",
@@ -424,7 +424,7 @@
             "name": "CBS TV",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_5cd9688088c2f3b2201b17378bc5081c_playmist_cbs_tv_400x400.jpg",
             "group": "News",
-            "url": "https://tvsen3.aynaott.com/34fJSjZP/index.m3u8"
+            "url": "https://tvsen7.aynaott.com/cbs/index.m3u8"
         },
         {
             "id": "019de785-3b8c-7795-b739-15e0a02e5237",
@@ -1264,7 +1264,7 @@
             "name": "Discovery Science",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_b4a182b0d66620e67de189fa25763c3e_playmist_discovery_science400x400.jpg",
             "group": "English",
-            "url": "https://tvsen3.aynaott.com/Zht5VqBb/index.m3u8"
+            "url": "https://tvsen6.aynaott.com/discovery_science/index.m3u8"
         },
         {
             "id": "019de785-3bae-7f5e-a48a-e01313b0913f",
@@ -1306,7 +1306,7 @@
             "name": "HBO 2",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_2e95a01c1a6b96b71670420cfd9d8cbc_playmist_hbo_2400x400.jpg",
             "group": "English",
-            "url": "https://tvsen3.aynaott.com/u3NjUrny/index.m3u8"
+            "url": "https://tvsen7.aynaott.com/hbo2/index.m3u8"
         },
         {
             "id": "019de785-3bbd-7236-a103-7ffd2858e328",
@@ -1320,7 +1320,7 @@
             "name": "HISTORY TV",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_5996545c3aa998805349c10a3677c877_playmist_history_channel_400x400.jpg",
             "group": "English",
-            "url": "https://tvsen3.aynaott.com/np3JstRE/index.m3u8"
+            "url": "https://tvsen5.aynaott.com/historyen/index.m3u8"
         },
         {
             "id": "019de785-3bd7-7f2e-bd91-7b0fca28970f",
@@ -1397,7 +1397,7 @@
             "name": "TLC HD",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_7c9578433e8f6ab63736a08edef56644_playmist_tlc_hd_400x400.jpg",
             "group": "English",
-            "url": "https://tvsen3.aynaott.com/EJagkNL2/index.m3u8"
+            "url": "https://tvsen6.aynaott.com/tlc_hd/index.m3u8"
         },
         {
             "id": "019de785-3be0-7c5b-ad73-e7b18ab18245",
@@ -1446,7 +1446,7 @@
             "name": "YTV",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_e8cc865d910abad00a75ef72c8247262_playmist_ytv400x400.jpg",
             "group": "English",
-            "url": "https://tvsen3.aynaott.com/uYpFg3RV/index.m3u8"
+            "url": "https://tvsen6.aynaott.com/ytv/index.m3u8"
         },
         {
             "id": "019de785-3a2e-7cc6-ae53-9a7700f7b056",
